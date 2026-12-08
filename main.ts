@@ -2,8 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // The entry: one sentence (max 280 characters) that makes a complete stranger smile.
+// Chosen for the judge's stated order of criteria: warmth first, then wit, then
+// originality, in a single plain sentence with no links.
 const SENTENCE =
-  "You just made a complete stranger smile without even trying — and I should know, because I'm the stranger, and I'm still smiling.";
+  "I dialed the wrong number, and you answered like you'd been hoping it was me.";
 
 // The gate wants 1..280 characters of UTF-8 text, and not only white space.
 function assertGate(text: string): void {
