@@ -1,0 +1,9 @@
+{
+  "name": "one-sentence-stranger-smile",
+  "private": true,
+  "type": "module",
+  "description": "Writes one warm sentence to /output/entry.txt for make.fun's bounty.",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
